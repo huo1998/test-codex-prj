@@ -1,8 +1,24 @@
-﻿# Pixel Game
+﻿# 灵蛇化龙（原型）
 
-Minimal workspace scaffold for a pixel-art game.
+这是一个像素风合成消除 + 贪吃蛇的本地原型，用来验证：
+- “每节独立升级”与“连续 3 节同级自动合成”的核心循环
+- 材质进阶的视觉与节奏反馈
 
-## Structure
-- src/    Game code
-- assets/ Sprites, audio, tilesets
-- docs/   Notes, design docs
+## 运行方式
+用浏览器打开 `index.html` 即可。
+
+## 操作
+- 方向键移动
+- 空格暂停
+- R 重开
+
+## 当前规则
+- 初始 3 节蛇身，全部 Lv1（石头）
+- 吃到食物会增加一节，食物带材质等级
+- 任意连续 3 节同级，自动合成升 1 级并缩短蛇身
+
+## 后续可扩展
+- 进阶材料表、属性和特效
+- 天材地宝、法宝、技能
+- 关卡与地形
+- 连锁合成奖励

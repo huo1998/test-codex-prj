@@ -1,0 +1,46 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>灵蛇化龙 - 原型</title>
+  <link rel="stylesheet" href="src/style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="hud">
+      <h1>灵蛇化龙</h1>
+      <div class="stats">
+        <div>长度: <span id="len">3</span></div>
+        <div>最高段位: <span id="maxlvl">1</span></div>
+        <div>连击: <span id="combo">0</span></div>
+        <div>灵物: <span id="relic">无</span></div>
+        <div>境界: <span id="path">凡境</span></div>
+        <div>得分: <span id="score">0</span></div>
+      </div>
+    </header>
+
+    <section class="stage">
+      <canvas id="game" width="640" height="640"></canvas>
+      <div class="legend">
+        <div class="legend-title">材质进阶</div>
+        <ol id="legend"></ol>
+        <div class="legend-title legend-sub">修行天梯</div>
+        <ol id="path-legend"></ol>
+        <div class="legend-title legend-sub">天材地宝</div>
+        <ol id="relic-legend"></ol>
+        <div class="legend-title legend-sub">地形机关</div>
+        <ol id="hazard-legend"></ol>
+      </div>
+    </section>
+
+    <section class="tips">
+      <div>方向键移动，空格暂停，R 重开。</div>
+      <div>移动端：单指滑动变向，轻点画布暂停。</div>
+      <div>同级连成 3 节自动合成升 1 级并缩短蛇身。</div>
+    </section>
+  </main>
+
+  <script src="src/game.js"></script>
+</body>
+</html>
